@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Fariyal Fatima, Android Developer</title>
+<meta name="claude:search" content="Personal portfolio of Fariyal Fatima, a final-year B.Tech CSE student who builds Android apps with Kotlin and Jetpack Compose. Shows two projects, ZarPay (a simulated wallet app) and FitCheck (an AI outfit stylist), plus skills and a hackathon finalist achievement. Dark gradient hero with a glass phone-shaped project switcher. Also known as a developer portfolio or resume site.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f1fa;--surface:#fff;--ink:#1a1a2e;--muted:#58586f;--line:#dedcec;--accent:#5b4bdb;--accent2:#e0457b;--chip:#ebe8fb;color-scheme:light;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e0e1a;--surface:#181829;--ink:#ecebf7;--muted:#a3a2bd;--line:#2c2c44;--accent:#9d90ff;--accent2:#ff7fae;--chip:#25243d;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e0e1a;--surface:#181829;--ink:#ecebf7;--muted:#a3a2bd;--line:#2c2c44;--accent:#9d90ff;--accent2:#ff7fae;--chip:#25243d;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.6 Figtree,system-ui,-apple-system,"Segoe UI",sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque",Figtree,system-ui,sans-serif;line-height:1.08;margin:0}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent2);outline-offset:3px;border-radius:8px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+.hero{position:relative;overflow:hidden;background:#0d0f26;color:#fff;padding:64px 0 84px;border-radius:0 0 44px 44px}
+.hero::before,.hero::after{content:"";position:absolute;border-radius:50%;filter:blur(70px);opacity:.55;pointer-events:none}
+.hero::before{width:420px;height:420px;background:#5b4bdb;top:-120px;right:-80px}
+.hero::after{width:360px;height:360px;background:#e0457b;bottom:-160px;left:-100px;opacity:.4}
+.hero .wrap{position:relative;z-index:1;display:grid;gap:48px;align-items:center}
+@media(min-width:860px){.hero .wrap{grid-template-columns:1.1fr .9fr}}
+h1{font-size:clamp(3rem,10vw,5.8rem);font-weight:800;letter-spacing:-.035em}
+.lead{max-width:32rem;margin:22px 0 30px;color:#c9c9e6;font-size:1.2rem}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:13px 24px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid #fff;color:#fff;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.main{background:linear-gradient(120deg,#6f5cff,#e0457b);border-color:transparent}
+.phone{width:min(100%,330px);margin:0 auto;background:rgba(255,255,255,.1);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.3);border-radius:40px;padding:18px 16px 22px;box-shadow:0 30px 60px -20px rgba(0,0,0,.6);transform:rotate(2.5deg);animation:rise .8s ease-out both}
+@keyframes rise{from{opacity:0;transform:translateY(26px) rotate(2.5deg)}to{opacity:1;transform:rotate(2.5deg)}}
+@media(prefers-reduced-motion:reduce){.phone{animation:none}.btn{transition:none}}
+.notch{width:70px;height:6px;border-radius:6px;background:rgba(255,255,255,.35);margin:0 auto 14px}
+.tabs{display:flex;gap:8px;margin-bottom:14px}
+.tabs button{flex:1;font:600 .95rem Figtree,sans-serif;padding:10px 0;border-radius:14px;border:0;background:rgba(255,255,255,.14);color:#fff;cursor:pointer}
+.tabs button[aria-selected="true"]{background:#fff;color:#2a1f7a}
+.panel h3{font-size:1.55rem;margin-bottom:6px}
+.panel p{margin:0 0 12px;color:#d6d6f0;font-size:.97rem;line-height:1.5}
+.panel ul{margin:0 0 12px;padding-left:18px;font-size:.92rem;line-height:1.5;color:#eeeefb}
+.panel li{margin-bottom:6px}
+.panel .chips{display:flex;flex-wrap:wrap;gap:6px;padding:0;list-style:none;margin:0 0 12px}
+.panel .chips li{background:rgba(255,255,255,.16);border-radius:999px;padding:3px 11px;font-size:.82rem;margin:0;color:#fff}
+.panel a{color:#ffd0e2;font-weight:600;font-size:.95rem}
+section{padding:60px 0 0}
+h2{font-size:clamp(1.8rem,4.5vw,2.5rem);margin-bottom:22px;letter-spacing:-.02em;font-weight:700}
+.cols{display:grid;gap:18px}
+@media(min-width:700px){.cols{grid-template-columns:repeat(3,1fr)}}
+.card{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:24px 22px 22px;overflow:hidden}
+.card::before{content:"";position:absolute;inset:0 0 auto 0;height:5px;background:linear-gradient(90deg,var(--accent),var(--accent2))}
+.card h3{font-size:1.2rem;margin-bottom:12px}
+.card p{margin:0;color:var(--muted)}
+.pills{display:flex;flex-wrap:wrap;gap:7px;padding:0;margin:0;list-style:none}
+.pills li{background:var(--chip);color:var(--ink);border-radius:999px;padding:4px 12px;font-size:.9rem}
+.wide{max-width:44rem}
+footer{padding:64px 0 60px}
+.talk{max-width:36rem;color:var(--muted);margin:0 0 22px}
+footer .btn{color:var(--accent);border-color:var(--accent)}
+footer .btn.main{color:#fff;border-color:transparent}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <h1>Fariyal Fatima</h1>
+      <p class="lead">I build Android apps with Kotlin and Jetpack Compose. Final-year B.Tech CSE student, looking for an Android internship or an Android developer role.</p>
+      <div class="btns">
+        <a class="btn main" href="https://github.com/Fariyal-Fatima" target="_blank" rel="noopener">See my GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/in/fariyal-fatima-820198330" target="_blank" rel="noopener">Message me on LinkedIn</a>
+      </div>
+    </div>
+    <div class="phone" aria-label="Project switcher">
+      <div class="notch"></div>
+      <div class="tabs" role="tablist">
+        <button role="tab" id="t0" aria-selected="true" aria-controls="p0">ZarPay</button>
+        <button role="tab" id="t1" aria-selected="false" aria-controls="p1">FitCheck</button>
+      </div>
+      <div class="panel" role="tabpanel" id="p0" aria-labelledby="t0">
+        <h3>ZarPay</h3>
+        <p>A simulated UPI-style wallet app. It is not connected to real UPI or NPCI. Team project; I built the Android app: UI, MVVM and Firebase.</p>
+        <ul>
+          <li>Peer-to-peer transfers with live transaction history.</li>
+          <li>Atomic transfers using Firebase multi-path updates, with amounts stored in paise.</li>
+          <li>MPIN hashed with bcrypt and locked after repeated wrong attempts.</li>
+          <li>Realtime Database Security Rules for per-user access and balance checks.</li>
+        </ul>
+        <ul class="chips"><li>Kotlin</li><li>Compose</li><li>MVVM</li><li>Firebase</li></ul>
+        <a href="https://github.com/Fariyal-Fatima/PaymentApp" target="_blank" rel="noopener">View the code</a>
+      </div>
+      <div class="panel" role="tabpanel" id="p1" aria-labelledby="t1" hidden>
+        <h3>FitCheck</h3>
+        <p>An AI outfit stylist. Pick an occasion and it suggests outfits from your own wardrobe. A college project.</p>
+        <ul>
+          <li>Gemini suggests outfits through Firebase AI Logic, using only items in your closet.</li>
+          <li>Reads a clothing photo and fills in its name, category, colour and style.</li>
+          <li>Every item ID in the AI’s JSON reply is checked against the closet.</li>
+          <li>Sign-up, login and an editable profile with Firebase Authentication.</li>
+        </ul>
+        <ul class="chips"><li>Kotlin</li><li>Compose</li><li>Gemini API</li><li>Firebase</li></ul>
+        <a href="https://github.com/Fariyal-Fatima/FitCheck" target="_blank" rel="noopener">View the code</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section>
+    <h2>What I work with</h2>
+    <div class="cols">
+      <div class="card"><h3>Mobile</h3><ul class="pills"><li>Kotlin</li><li>Jetpack Compose</li><li>Material 3</li><li>MVVM</li><li>Coroutines and Flow</li><li>Navigation Compose</li><li>Android SDK</li></ul></div>
+      <div class="card"><h3>Backend and cloud</h3><ul class="pills"><li>Firebase Auth</li><li>Realtime Database</li><li>Security Rules</li><li>App Check</li><li>Gemini API</li></ul></div>
+      <div class="card"><h3>Tools</h3><ul class="pills"><li>Android Studio</li><li>VS Code</li><li>Git and GitHub</li><li>Logcat</li><li>Java (OOP)</li></ul></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Achievement</h2>
+    <div class="card wide">
+      <h3>Finalist, InnovaHack Chapter 1</h3>
+      <p>Mumbai, July 2026. Our team reached the finals with ZarPay. I owned the full frontend UI and UX and the Firebase integration.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Education</h2>
+    <div class="card wide">
+      <h3>B.Tech, Computer Science and Engineering</h3>
+      <p>CSJM University, 2023 to present. Final year.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap">
+  <h2>Let’s talk</h2>
+  <p class="talk">I’m looking for an Android internship or an Android developer role, remote or on-site. The fastest way to reach me is LinkedIn.</p>
+  <div class="btns">
+    <a class="btn main" href="https://www.linkedin.com/in/fariyal-fatima-820198330" target="_blank" rel="noopener">Message me on LinkedIn</a>
+    <a class="btn" href="https://github.com/Fariyal-Fatima" target="_blank" rel="noopener">See my GitHub</a>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var tabs=document.querySelectorAll('[role="tab"]');
+  tabs.forEach(function(t){
+    t.addEventListener('click',function(){
+      tabs.forEach(function(o){
+        var on=o===t;
+        o.setAttribute('aria-selected',on);
+        document.getElementById(o.getAttribute('aria-controls')).hidden=!on;
+      });
+    });
+  });
+})();
+</script>
+</body>
+</html>
